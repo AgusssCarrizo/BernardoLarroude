@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 
 // Hero
 export default function Hero() {
@@ -40,10 +41,10 @@ export default function Hero() {
             <button className="btn btn-pet" type="submit" style={{ minHeight: '44px' }}>Buscar</button>
           </form>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-            <a href="#tramites" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Tasas municipales</a>
-            <a href="#tramites" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Licencia de conducir</a>
-            <a href="#tramites" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Guías de ganado</a>
-            <a href="#tramites" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Juzgado de Faltas</a>
+            <Link to="/tramites/tasas-municipales" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Tasas municipales</Link>
+            <Link to="/tramites/licencia-de-conducir" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Licencia de conducir</Link>
+            <Link to="/tramites/guias-de-ganado" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Guías de ganado</Link>
+            <Link to="/tramites/juzgado-de-faltas" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Juzgado de Faltas</Link>
             <a href="#contacto" style={{ color: '#FFFFFF', textDecoration: 'none', fontSize: '13px', fontWeight: '600', padding: '8px 14px', borderRadius: '999px', border: '1px solid rgba(255,255,255,.3)' }}>Reclamos</a>
           </div>
         </div>

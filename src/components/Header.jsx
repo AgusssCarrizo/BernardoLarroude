@@ -4,13 +4,16 @@ import './Header.css'
 
 // Los links con "#" llevan a una sección de la página de inicio (desde cualquier página).
 const NAV = [
-  { label: 'Trámites', to: '/#tramites' },
+  { label: 'Trámites', to: '/tramites' },
   { label: 'Noticias', to: '/#noticias' },
   { label: 'Agenda', to: '/#agenda' },
   { label: 'Termas', to: '/termas' },
   { label: 'Conocé Larroudé', to: '/#conoce' },
   { label: 'Contacto', to: '/#contacto' },
 ]
+
+// "/tramites" queda activo también en "/tramites/licencia-de-conducir"; los links a secciones (#) nunca
+const isActive = (to, pathname) => !to.includes('#') && (pathname === to || pathname.startsWith(to + '/'))
 
 const CardIcon = () => (
   <svg className="ico" style={{ width: '18px', height: '18px' }} viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" /><path d="M2 10h20M6 15h4" /></svg>
@@ -46,17 +49,17 @@ export default function Header() {
 
           <nav id="menu-principal" className={open ? 'nav-links is-open' : 'nav-links'} aria-label="Principal">
             {NAV.map((item) => (
-              <Link key={item.to} to={item.to} aria-current={item.to === pathname ? 'page' : undefined}>
+              <Link key={item.to} to={item.to} aria-current={isActive(item.to, pathname) ? 'page' : undefined}>
                 {item.label}
               </Link>
             ))}
             <div className="nav-cta">
-              <Link className="btn btn-lima" to="/#tramites"><CardIcon />Pagar tasas</Link>
+              <Link className="btn btn-lima" to="/tramites/tasas-municipales"><CardIcon />Pagar tasas</Link>
             </div>
           </nav>
 
           <div className="header-actions">
-            <Link className="btn btn-lima header-cta" to="/#tramites"><CardIcon />Pagar tasas</Link>
+            <Link className="btn btn-lima header-cta" to="/tramites/tasas-municipales"><CardIcon />Pagar tasas</Link>
             <button
               type="button"
               className="menu-toggle"

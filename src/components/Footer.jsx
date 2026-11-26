@@ -32,10 +32,10 @@ export default function Footer() {
             </div>
             <div style={colStyle}>
               <h3 className="disp" style={titleStyle}>Trámites</h3>
-              <Link to="/#tramites">Tasas municipales</Link>
-              <Link to="/#tramites">Licencia de conducir</Link>
-              <Link to="/#tramites">Guías de ganado</Link>
-              <Link to="/#tramites">Juzgado de Faltas</Link>
+              <Link to="/tramites/tasas-municipales">Tasas municipales</Link>
+              <Link to="/tramites/licencia-de-conducir">Licencia de conducir</Link>
+              <Link to="/tramites/guias-de-ganado">Guías de ganado</Link>
+              <Link to="/tramites/juzgado-de-faltas">Juzgado de Faltas</Link>
             </div>
             <div style={colStyle}>
               <h3 className="disp" style={titleStyle}>Seguinos</h3>

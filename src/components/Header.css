@@ -42,6 +42,7 @@
   font-size: 15px;
   padding: 10px 4px;
   border-bottom: 2px solid transparent;
+  white-space: nowrap; /* que "Conocé Larroudé" nunca se parta en dos líneas */
 }
 .nav-links > a:hover { color: #1E7A47; border-bottom-color: #A8D02F; }
 .nav-links > a[aria-current="page"] { color: #1E7A47; border-bottom-color: #A8D02F; }
@@ -52,7 +53,8 @@
 /* Sólo en móvil */
 .menu-toggle, .nav-cta, .nav-backdrop { display: none; }
 
-@media (max-width: 1040px) {
+/* El menú completo (logo + 6 links + botón) necesita ~1200px; por debajo pasa a hamburguesa */
+@media (max-width: 1199px) {
   .header-bar { min-height: 72px; }
   .header-logo img { width: 46px; height: 46px; }
   .header-logo-name { font-size: 22px; }

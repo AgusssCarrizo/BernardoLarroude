@@ -1,5 +1,6 @@
 /* Margen para que los saltos a #seccion no queden tapados por el header fijo */
 html{scroll-padding-top:96px}
+@media (max-width:1199px){html{scroll-padding-top:84px}}
 body{margin:0;font-family:'Montserrat',system-ui,sans-serif;color:#10302C;background:#F4F6EC;-webkit-font-smoothing:antialiased}
 a{color:#0B4A45}a:hover{color:#1E7A47}
 *{box-sizing:border-box}
@@ -33,7 +34,6 @@ img,video{display:block;max-width:100%}
 :focus-visible{outline:3px solid #A8D02F;outline-offset:2px}
 .sub-links a{color:#CFE0D9;text-decoration:none;font-size:14px;font-weight:600;padding:8px 0}.sub-links a:hover{color:#A8D02F}
 @media (max-width:1040px){
-html{scroll-padding-top:84px}
 .sub-links{width:100%;overflow-x:auto;flex-wrap:nowrap !important}
 .hero-grid,.news-grid,.know-grid,.split,.ig-wrap{grid-template-columns:minmax(0,1fr)}
 .g4{grid-template-columns:repeat(2,minmax(0,1fr))}

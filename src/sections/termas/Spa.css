@@ -1,0 +1,138 @@
+/* Spa y terapias: 5 columnas (texto + foto) / 7 columnas (tratamientos) */
+.spa-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 48px;
+  align-items: center;
+}
+.spa-intro {
+  grid-column: span 5;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.spa-lead {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4F625E;
+  max-width: 440px;
+}
+.spa-media {
+  position: relative;
+  margin-top: 6px;
+}
+.spa-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.spa-badge {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px 8px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 18px rgba(8, 58, 54, .14);
+  color: #0B4A45;
+  font-size: 13px;
+  font-weight: 600;
+}
+.spa-badge-ico {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #A8D02F;
+  color: #0B4A45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Lista de tratamientos */
+.spa-list {
+  grid-column: span 7;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.spa-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8DA;
+  border-radius: 16px;
+}
+.spa-ico {
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  background: #EEF5D6;
+  color: #0B4A45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spa-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.spa-text h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #10302C;
+}
+.spa-text p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4F625E;
+}
+.spa-tag {
+  background: #EEF5D6;
+  color: #1E7A47;
+  white-space: nowrap;
+}
+
+/* Destacado: Hidromasajes */
+.spa-item--featured {
+  padding: 20px 24px;
+  background: #0B4A45;
+  border-color: #0B4A45;
+}
+.spa-item--featured .spa-ico {
+  background: rgba(168, 208, 47, .16);
+  color: #A8D02F;
+}
+.spa-item--featured .spa-text h3 { color: #FFFFFF; font-size: 18px; }
+.spa-item--featured .spa-text p { color: #CFE0D9; }
+.spa-item--featured .spa-tag { background: #A8D02F; color: #0B4A45; }
+
+@media (max-width: 1040px) {
+  .spa-grid { gap: 32px; }
+  .spa-intro, .spa-list { grid-column: 1 / -1; }
+  .spa-lead { max-width: 560px; }
+  .spa-media img { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 620px) {
+  .spa-media img { aspect-ratio: 4 / 3; }
+  .spa-item { grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; padding: 14px 16px; }
+  .spa-item--featured { padding: 18px 16px; }
+  .spa-ico { width: 44px; height: 44px; grid-row: span 2; align-self: start; }
+  .spa-tag { grid-column: 2; justify-self: start; }
+}
